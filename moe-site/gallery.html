@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>moeka fukuda</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <script src="script.js"></script>
+  <div class="wrapper">
+  <header>
+    <h1>moeka fukuda</h1>
+    <nav>
+      <a href="index.html">Welcome</a>
+      <a href="works.html">Works</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="events.html">Events</a>
+      <a href="shop.html">Shop</a>
+      <a href="contact.html">contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="gallery">
+      <h2>写真紹介</h2>
+      <div class="work">
+        <div class="stories-container">
+          <div class="story">
+            <img src="images/IMG_3239.JPG" alt="写真1" class="thumbnail" onclick="openLightbox()" />
+            <p>『物語1の名前』<br>短い紹介文など</p>
+            <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+            <div class="lightbox-content" onclick="event.stopPropagation()">
+                <!-- 関連写真たち -->
+                <img src="images/IMG_3239.JPG" alt="写真1" />
+                <img src="images/IMG_3239.jpg" alt="写真2" />
+                <img src="images/IMG_3239.jpg" alt="写真3" />
+                <!-- 必要に応じて増やせます -->
+              </div>
+            </div>
+          </div>
+          <div class="story">
+            <img src="images/IMG_3240.JPG" alt="写真1" class="thumbnail" onclick="openLightbox2()" />
+            <p>『物語2の名前』<br>短い紹介文など</p>
+            <div id="lightbox2" class="lightbox" onclick="closeLightbox2()">
+              <div class="lightbox-content" onclick="event.stopPropagation()">
+                  <!-- 関連写真たち -->
+                  <img src="images/IMG_3240.JPG" alt="写真1" />
+                  <img src="images/IMG_3240.jpg" alt="写真2" />
+                  <img src="images/IMG_3240.jpg" alt="写真3" />
+                  <!-- 必要に応じて増やせます -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- さらに作品を追加 -->
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 作家〇〇 All rights reserved.</p>
+  </footer>
+  </div>
+</body>
+</html>
